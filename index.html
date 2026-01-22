@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>IIIF Scrollytelling Exemplar</title>
+  </head>
+  <body>
+    <div class="wrap">
+      <section class="stage" id="stage">
+        <!-- MAP -->
+        <div id="mapStage" class="pane"></div>
+
+        <!-- IMAGE -->
+        <img id="imgStage" class="pane" alt="" />
+
+        <!-- VIDEO -->
+        <video id="videoStage" class="pane" playsinline muted preload="metadata" controls></video>
+
+        <!-- AUDIO -->
+        <div id="audioPane" class="pane audioPane">
+          <img id="audioBackdrop" alt="" />
+          <audio id="audioStage" preload="metadata" controls></audio>
+        </div>
+
+        <div class="hud">
+          <div class="kicker">IIIF + GSAP Scrollytelling</div>
+          <div id="hudTitle" class="title">Loading…</div>
+          <div id="hudMeta" class="meta"></div>
+        </div>
+      </section>
+
+      <section class="steps" id="steps"></section>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
